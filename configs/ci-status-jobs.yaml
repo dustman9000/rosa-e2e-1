@@ -528,8 +528,8 @@ categories:
     name: OCM FVT OSDFM INT
     gating: false
     team: rosa_svc_fm
-    slack_channel: team-rosa-fleet-manager
-    slack_alias: team-rosa-fleet-manager
+    slack_channel: team-rosa-hcp-platform
+    slack_alias: team-rosa-hcp-platform
     labels: [ci-failure, ocm-fvt, osd-fleet-manager]
     prow_filter: "https://prow.ci.openshift.org/?type=periodic&job=*ocm-fvt-osdfm-integration*"
     jobs:
@@ -549,8 +549,8 @@ categories:
     name: OCM FVT OSDFM STG
     gating: true
     team: rosa_svc_fm
-    slack_channel: team-rosa-fleet-manager
-    slack_alias: team-rosa-fleet-manager
+    slack_channel: team-rosa-hcp-platform
+    slack_alias: team-rosa-hcp-platform
     labels: [ci-failure, ocm-fvt, osd-fleet-manager]
     prow_filter: "https://prow.ci.openshift.org/?type=periodic&job=*ocm-fvt-osdfm-staging*"
     jobs:

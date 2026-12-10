@@ -508,8 +508,8 @@ categories:
     team:
       id: bd8a0aae-863d-4ea3-a697-028b5043fc08
       name: ROSA Fleet Manager
-      slack_channel: team-rosa-fleet-manager
-      slack_alias: team-rosa-fleet-manager
+      slack_channel: team-rosa-hcp-platform
+      slack_alias: team-rosa-hcp-platform
     labels:
       - ci-failure
       - ocm-fvt
@@ -534,8 +534,8 @@ categories:
     team:
       id: bd8a0aae-863d-4ea3-a697-028b5043fc08
       name: ROSA Fleet Manager
-      slack_channel: team-rosa-fleet-manager
-      slack_alias: team-rosa-fleet-manager
+      slack_channel: team-rosa-hcp-platform
+      slack_alias: team-rosa-hcp-platform
     labels:
       - ci-failure
       - ocm-fvt
